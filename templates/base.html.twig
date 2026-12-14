@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}URANIE · Planétarium{% endblock %}</title>
+    {% block stylesheets %}{% endblock %}
+</head>
+<body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+    {# Navigation fixe (commune à toutes les pages) #}
+    <header class="navigation">
+        <a class="navigation__logo" href="{{ path('home') }}">
+            <img src="/images/logo-uranie.svg" alt="URANIE — accueil">
+        </a>
+
+        <nav class="navigation__liens" aria-label="Navigation principale">
+            <ul>
+                <li><a href="#">Séances</a></li>
+                <li><a href="#">Activités</a></li>
+                <li><a href="#">Calendrier</a></li>
+                <li><a href="#">Boutique</a></li>
+            </ul>
+        </nav>
+
+        <a class="navigation__reserver" href="#">Réserver</a>
+
+        <a class="navigation__panier" href="{{ path('panier') }}">
+            <img src="/images/icones/panier.svg" alt="">
+            <span class="visuellement-cache">Panier, </span>
+            <span class="navigation__compteur">0</span>
+            <span class="visuellement-cache"> article(s)</span>
+        </a>
+        <a class="navigation__compte" href="{{ path('connexion') }}">
+            <img src="/images/icones/compte.svg" alt="">
+            <span class="visuellement-cache">Mon compte</span>
+        </a>
+        <button class="navigation__langue" type="button">FR</button>
+        <button class="navigation__accessibilite" type="button">
+            <img src="/images/icones/accessibilite.svg" alt="">
+            <span class="visuellement-cache">Options d’accessibilité</span>
+        </button>
+    </header>
+
+    <main id="contenu">
+        {% block body %}{% endblock %}
+    </main>
+
+    {# Pied de page (commun à toutes les pages) #}
+    <footer class="pied-de-page">
+        <img class="pied-de-page__logo" src="/images/logo-uranie.svg" alt="URANIE">
+        <p class="pied-de-page__slogan">Le ciel se partage.</p>
+
+        <nav class="pied-de-page__colonne" aria-labelledby="pied-visiter">
+            <h2 id="pied-visiter">Visiter</h2>
+            <ul>
+                <li><a href="#">Informations pratiques</a></li>
+                <li><a href="{{ path('contact') }}">Contact</a></li>
+                <li><a href="{{ path('faq') }}">FAQ</a></li>
+            </ul>
+        </nav>
+        <nav class="pied-de-page__colonne" aria-labelledby="pied-a-propos">
+            <h2 id="pied-a-propos">À propos du site</h2>
+            <ul>
+                <li><a href="{{ path('mentions_legales') }}">Mentions légales</a></li>
+                <li><a href="{{ path('cgv') }}">CGV</a></li>
+                <li><a href="{{ path('confidentialite') }}">RGPD</a></li>
+                <li><a href="{{ path('cookies') }}">Cookies</a></li>
+                <li><a href="{{ path('accessibilite') }}#declaration">Déclaration d’accessibilité</a></li>
+            </ul>
+        </nav>
+        <nav class="pied-de-page__colonne" aria-labelledby="pied-reseaux">
+            <h2 id="pied-reseaux">Suivez Uranie</h2>
+            <ul>
+                <li><a href="#">Instagram ↗</a></li>
+                <li><a href="#">Facebook ↗</a></li>
+                <li><a href="#">YouTube ↗</a></li>
+            </ul>
+        </nav>
+
+        <p class="pied-de-page__copyright">© URANIE · Planétarium</p>
+        <a class="pied-de-page__haut" href="#">↑ Haut de page</a>
+    </footer>
+
+    {% block javascripts %}{% endblock %}
+</body>
+</html>

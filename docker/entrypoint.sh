@@ -9,6 +9,7 @@ npm run build
 
 # Apache (www-data) doit pouvoir écrire le cache Symfony
 mkdir -p var
-chmod -R a+rwX var
+# "|| true" : certains disques (exFAT) refusent chmod, sans conséquence
+chmod -R a+rwX var || true
 
 exec "$@"

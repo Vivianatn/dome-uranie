@@ -1,0 +1,19 @@
+{# Menu de l'espace client. Variable : actif = 'profil' | 'achats' #}
+<nav class="menu-client" aria-label="Espace client">
+    <div class="menu-client__utilisateur">
+        <span class="menu-client__avatar" aria-hidden="true">CM</span>
+        <p>
+            <strong>Camille Martin</strong>
+            <span>Membre depuis 2025</span>
+        </p>
+    </div>
+    <ul>
+        <li><a href="{{ path('profil') }}"{% if actif == 'profil' %} aria-current="page"{% endif %}><span aria-hidden="true">☾</span> Mon profil</a></li>
+        <li><a href="#"><span aria-hidden="true">✦</span> Mes réservations</a></li>
+        <li><a href="{{ path('achats') }}"{% if actif == 'achats' %} aria-current="page"{% endif %}><span aria-hidden="true">◇</span> Mes achats</a></li>
+        <li><a href="#"><span aria-hidden="true">⚓</span> Badges des moussaillons</a></li>
+        <li><a href="#"><span aria-hidden="true">✧</span> Préférences</a></li>
+        <li><a href="{{ path('accessibilite') }}"><span aria-hidden="true">◐</span> Accessibilité</a></li>
+        <li><a href="#"><span aria-hidden="true">↩</span> Se déconnecter</a></li>
+    </ul>
+</nav>

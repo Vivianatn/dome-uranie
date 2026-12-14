@@ -1,14 +1,288 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Dôme Uranie</title>
-    <link rel="stylesheet" href="/build/app.css">
-</head>
-<body>
-    {# Vue.js se monte ici #}
-    <div id="app"></div>
-    <script type="module" src="/build/app.js"></script>
-</body>
-</html>
+{% extends 'base.html.twig' %}
+
+{% block title %}Dôme Uranie · Le ciel est à portée de regard{% endblock %}
+
+{% block body %}
+    {# Fond : ciel étoilé continu + décors art nouveau (purement visuels) #}
+    <div class="decor-ciel" aria-hidden="true"></div>
+
+    {# 02 · Dôme Uranie #}
+    <section class="accueil-hero" aria-labelledby="hero-titre">
+        <h1 id="hero-titre">Dôme Uranie</h1>
+        <p class="accueil-hero__slogan">Le ciel est à portée de regard.</p>
+
+        <figure class="accueil-hero__dome">
+            <img src="/images/accueil/dome.png" alt="">
+        </figure>
+
+        <div class="cartouche cartouche--ciel">
+            <p class="cartouche__titre"><span aria-hidden="true">☽</span> Ciel du jour</p>
+            <p class="cartouche__valeur">Ciel dégagé</p>
+            <p class="cartouche__detail">Levez les yeux.</p>
+        </div>
+        <div class="cartouche cartouche--statut">
+            <p class="cartouche__titre"><span aria-hidden="true">●</span> Statut du jour</p>
+            <p class="cartouche__valeur">Ouvert</p>
+            <p class="cartouche__detail">14 h 00 – 23 h 00</p>
+        </div>
+    </section>
+
+    {# 03 · Choix du parcours #}
+    <section class="parcours" aria-labelledby="parcours-titre">
+        <h2 id="parcours-titre">Choisissez votre parcours</h2>
+
+        <article class="parcours__carte parcours__carte--explorateurs">
+            <img class="parcours__nuage" src="/images/accueil/nuage-explorateurs.png" alt="">
+            <img class="parcours__mascotte" src="/images/accueil/mascotte-enfant.png" alt="">
+            <p class="parcours__type">Parcours enfant</p>
+            <h3>Explorateurs</h3>
+            <p>Je viens pour jouer &amp; explorer !</p>
+            <a href="#">Explorer <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="parcours__carte parcours__carte--observateurs">
+            <img class="parcours__nuage" src="/images/accueil/nuage-observateurs.png" alt="">
+            <img class="parcours__mascotte" src="/images/accueil/mascotte-adulte.png" alt="">
+            <p class="parcours__type">Parcours adulte</p>
+            <h3>Observateurs</h3>
+            <p>Je viens pour m’informer, réserver.</p>
+            <a href="#">Observer <span aria-hidden="true">↗</span></a>
+        </article>
+    </section>
+
+    <div class="decor-separateur" aria-hidden="true"></div>
+
+    {# 04 · Prochaines séances #}
+    <section class="seances" aria-labelledby="seances-titre">
+        <p class="sur-titre">Le programme du dôme</p>
+        <h2 id="seances-titre">Prochaines séances</h2>
+
+        <ul class="seances__liste">
+            <li>
+                <article class="carte-seance">
+                    <div class="carte-seance__illustration">
+                        <img src="/images/seances/la-lune-de-pres.jpg" alt="">
+                        <p class="carte-seance__ruban">Nouveauté</p>
+                        <p class="carte-seance__planete">N°1 / Lune</p>
+                        <h3 class="carte-seance__titre">La lune de près</h3>
+                    </div>
+                    <div class="carte-seance__infos">
+                        <p class="carte-seance__date">Lundi 8 sept.</p>
+                        <p class="carte-seance__horaire">14 h 00</p>
+                        <p class="carte-seance__places">24 places restantes</p>
+                        <hr>
+                        <p class="carte-seance__tarif">À partir de <strong>8 €</strong></p>
+                        <a class="carte-seance__bouton" href="#">Réserver<span class="visuellement-cache"> « La lune de près »</span></a>
+                    </div>
+                </article>
+            </li>
+            <li>
+                <article class="carte-seance">
+                    <div class="carte-seance__illustration">
+                        <img src="/images/seances/cartes-du-ciel.jpg" alt="">
+                        <p class="carte-seance__planete">N°2 / Constellations</p>
+                        <h3 class="carte-seance__titre">Cartes du ciel</h3>
+                    </div>
+                    <div class="carte-seance__infos">
+                        <p class="carte-seance__date">Vendredi 11 sept.</p>
+                        <p class="carte-seance__horaire">16 h 30</p>
+                        <p class="carte-seance__places">12 places restantes</p>
+                        <hr>
+                        <p class="carte-seance__tarif">À partir de <strong>10 €</strong></p>
+                        <a class="carte-seance__bouton" href="#">Réserver<span class="visuellement-cache"> « Cartes du ciel »</span></a>
+                    </div>
+                </article>
+            </li>
+            <li>
+                <article class="carte-seance">
+                    <div class="carte-seance__illustration">
+                        <img src="/images/seances/aux-confins-du-systeme-solaire.jpg" alt="">
+                        <p class="carte-seance__planete">N°3 / Planètes</p>
+                        <h3 class="carte-seance__titre">Aux confins du Système solaire</h3>
+                    </div>
+                    <div class="carte-seance__infos">
+                        <p class="carte-seance__date">Samedi 12 sept.</p>
+                        <p class="carte-seance__horaire">18 h 00</p>
+                        <p class="carte-seance__places">32 places restantes</p>
+                        <hr>
+                        <p class="carte-seance__tarif">À partir de <strong>8 €</strong></p>
+                        <a class="carte-seance__bouton" href="#">Réserver<span class="visuellement-cache"> « Aux confins du Système solaire »</span></a>
+                    </div>
+                </article>
+            </li>
+        </ul>
+
+        <div class="carrousel-points" role="group" aria-label="Pages des séances">
+            <button type="button" aria-label="Page 1" aria-current="true"></button>
+            <button type="button" aria-label="Page 2"></button>
+            <button type="button" aria-label="Page 3"></button>
+            <button type="button" aria-label="Page 4"></button>
+            <button type="button" aria-label="Page 5"></button>
+        </div>
+
+        <a class="bouton-contour" href="#">Voir toutes les séances <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <div class="decor-frise" aria-hidden="true"></div>
+
+    {# 05 · Informations essentielles #}
+    <section class="infos" aria-labelledby="infos-titre">
+        <div class="decor-saturne" aria-hidden="true"></div>
+        <div class="decor-croissant" aria-hidden="true"></div>
+        <div class="decor-etoiles" aria-hidden="true"></div>
+
+        <p class="sur-titre">Préparer sa visite</p>
+        <h2 id="infos-titre">Informations essentielles</h2>
+
+        <div class="infos__bloc">
+            <h3>Horaires de la saison actuelle</h3>
+            <ul>
+                <li>Lundi, Mardi, Mercredi · 14 h 00 – 20 h 00</li>
+                <li>Jeudi · 14 h 00 – 23 h 00</li>
+                <li>Vendredi · 14 h 00 – 23 h 00</li>
+                <li>Samedi · 14 h 00 – 23 h 00</li>
+            </ul>
+        </div>
+
+        <div class="infos__bloc">
+            <h3>Accès</h3>
+            <address>
+                142 Chemin des Marmottes<br>
+                Chalet L’Édelweiss<br>
+                73400 Ugine<br>
+                France
+            </address>
+        </div>
+
+        <div class="infos__bloc infos__bloc--tarifs">
+            <h3>Tarifs</h3>
+            <table class="tableau-tarifs">
+                <tbody>
+                    <tr>
+                        <th scope="row">Tarif enfant</th>
+                        <td>À partir de X €</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tarif adulte <span>À partir de 13 ans</span></th>
+                        <td>À partir de X €</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tarif famille <span>2 adultes et 1 à 3 enfants</span></th>
+                        <td>À partir de X €</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tarif scolaire et groupes</th>
+                        <td>Sur devis</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Tarif réduit</th>
+                        <td>À partir de X €</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <a class="bouton-contour" href="#">Plus d’infos &amp; Accessibilité</a>
+    </section>
+
+    {# 06 · Qui sommes-nous ? #}
+    <section class="a-propos" aria-labelledby="a-propos-titre">
+        <div class="decor-aureole" aria-hidden="true"></div>
+        <figure class="a-propos__orbite">
+            <img src="/images/accueil/orbite-graduee.png" alt="">
+        </figure>
+        <span class="a-propos__etoile" aria-hidden="true">✦</span>
+        <span class="a-propos__etoile" aria-hidden="true">✧</span>
+
+        <h2 id="a-propos-titre">Qui sommes-nous ?</h2>
+        <p class="a-propos__accroche">À Uranie, on lève les yeux ensemble.</p>
+        <p>
+            Chez URANIE, on pense que l’espace n’est pas réservé aux spécialistes. Sous notre dôme, des médiateurs
+            passionnés vous racontent le ciel simplement, sans jargon et sans question bête. Les enfants rejoignent
+            l’équipage et partent en mission avec leur mascotte, pendant que les ados et les adultes découvrent
+            l’astronomie autrement, en séance ou en soirée d’observation. Notre promesse : l’espace, sans prise de
+            tête, avec une vraie rigueur scientifique derrière.
+        </p>
+    </section>
+
+    <div class="decor-frise" aria-hidden="true"></div>
+
+    {# 07 · Groupes, familles et écoles #}
+    <section class="groupes" aria-labelledby="groupes-titre">
+        <h2 id="groupes-titre">Groupes, familles et écoles</h2>
+        <hr>
+        <p>
+            Une sortie sous les étoiles pour regarder, questionner et découvrir ensemble. Séances sous le dôme et
+            ateliers d’astronomie s’adaptent à l’âge et à la curiosité de votre groupe.
+        </p>
+        <a class="bouton-plein" href="#">Découvrir les visites de groupe <span aria-hidden="true">↗</span></a>
+
+        <div class="galerie">
+            <div class="decor-coin decor-coin--haut-gauche" aria-hidden="true"></div>
+            <div class="decor-coin decor-coin--haut-droite" aria-hidden="true"></div>
+            <figure>
+                <img src="/images/accueil/galerie-seance-famille.jpg" alt="Une famille assiste à une séance sous le dôme">
+                <figcaption>Sous le dôme</figcaption>
+            </figure>
+            <figure>
+                <img src="/images/accueil/galerie-atelier-scolaire.jpg" alt="Une classe participe à un atelier d’astronomie">
+                <figcaption>En atelier</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    {# 08 · Newsletter et boutique #}
+    <section class="newsletter-boutique">
+        <div class="newsletter" aria-labelledby="newsletter-titre" role="region">
+            <img class="newsletter__illustration" src="/images/accueil/lettre-celeste.svg" alt="">
+            <p class="sur-titre">Newsletter</p>
+            <h2 id="newsletter-titre">La lettre céleste</h2>
+            <p>De nouvelles séances, des rendez-vous sous le dôme et une curiosité du ciel, directement dans votre boîte mail.</p>
+
+            <form class="newsletter__formulaire" method="post" action="#">
+                <label for="newsletter-email">Votre adresse e-mail</label>
+                <input id="newsletter-email" name="email" type="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+                <button type="submit">S’inscrire</button>
+            </form>
+
+            <div class="decor-coin decor-coin--bas-gauche" aria-hidden="true"></div>
+            <div class="decor-coin decor-coin--bas-droite" aria-hidden="true"></div>
+        </div>
+
+        <div class="boutique" aria-labelledby="boutique-titre" role="region">
+            <p class="sur-titre">Boutique</p>
+            <h2 id="boutique-titre">La boutique Uranie</h2>
+            <hr>
+            <p>Un morceau de ciel à emporter.</p>
+            <a class="bouton-contour" href="#">Toute la boutique <span aria-hidden="true">↗</span></a>
+
+            <div class="carrousel">
+                <button class="carrousel__precedent" type="button" aria-label="Produit précédent">‹</button>
+                <ul class="carrousel__produits">
+                    <li>
+                        <a href="#">
+                            <img src="/images/boutique/carte-du-ciel.jpg" alt="">
+                            <span>Carte du ciel</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="/images/boutique/carnet-lunaire.jpg" alt="">
+                            <span>Carnet lunaire</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <img src="/images/boutique/affiche-saturne.jpg" alt="">
+                            <span>Affiche Saturne</span>
+                        </a>
+                    </li>
+                </ul>
+                <button class="carrousel__suivant" type="button" aria-label="Produit suivant">›</button>
+            </div>
+
+            <div class="decor-coin decor-coin--bas-gauche" aria-hidden="true"></div>
+            <div class="decor-coin decor-coin--bas-droite" aria-hidden="true"></div>
+        </div>
+    </section>
+{% endblock %}

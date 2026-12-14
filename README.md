@@ -94,14 +94,15 @@ La table apparaît ensuite dans phpMyAdmin.
 assets/            -> Vue.js (app.js = point d'entrée, App.vue = composant principal)
 src/Controller/    -> Contrôleurs Symfony (pages et API)
 src/Entity/        -> Entités Doctrine (= tables de la base)
-templates/         -> Templates Twig (home.html.twig charge Vue)
+templates/         -> Templates Twig (base.html.twig = menu + pied de page, home.html.twig = accueil)
+public/images/     -> Images du site (à exporter depuis Figma)
 config/            -> Configuration Symfony
 migrations/        -> Migrations de base de données
 .env               -> Variables (connexion à la base, etc.)
 docker/            -> Config Apache + script de démarrage du conteneur
 ```
 
-Comment Vue et Symfony se parlent : Symfony affiche `templates/home.html.twig`, qui charge `public/build/app.js` (Vue compilé). Vue appelle ensuite l'API Symfony (exemple : `/api/hello` dans `src/Controller/HomeController.php`).
+Les pages sont rendues par Symfony avec Twig (`templates/`). Vue (`assets/`) sert aux parties interactives : pour l'utiliser dans une page, ajouter `<div id="app"></div>` et `<script type="module" src="/build/app.js"></script>`. Vue peut appeler l'API Symfony (exemple : `/api/hello` dans `src/Controller/HomeController.php`).
 
 ---
 
@@ -114,17 +115,36 @@ Comment Vue et Symfony se parlent : Symfony affiche `templates/home.html.twig`, 
 → Dans un PowerShell administrateur : `wsl --install`, puis redémarrer.
 Si ça ne suffit pas : activer la virtualisation (VT-x / SVM) dans le BIOS.
 
+**`docker ps` répond `500 Internal Server Error` / Docker plante au démarrage**
+→ Souvent le disque `C:` est plein (Docker y stocke ses données et doit pouvoir grossir). Déplacer ces données sur un autre disque : Docker Desktop → ⚙️ Settings → **VM resources** → **Disk image location** → choisir par ex. `E:\DockerData` (créer le dossier avant) → **Apply & restart**.
+
+**`Segmentation fault` ou `exec format error` dans les logs du conteneur**
+→ Les images Docker sont abîmées (souvent après un disque plein). Tout supprimer et reconstruire
+(⚠️ efface la base de données) :
+```bash
+docker compose down -v
+docker system prune -a -f
+docker builder prune -a -f
+docker compose up -d --build
+```
+
 **`Bind for 0.0.0.0:8084 failed: port is already allocated`**
 → Un autre logiciel utilise le port (WAMP, XAMPP, Skype, un autre projet…). Le fermer, **ou** changer le port dans `docker-compose.yml` (ex. `"8094:80"`) puis `docker compose up -d`.
 
 **Le site ne répond pas / « Connexion impossible » juste après le démarrage**
 → C'est normal au premier lancement : l'installation tourne encore. Regarder `docker compose logs -f app` et attendre `apache2 -D FOREGROUND`.
+Le tout premier affichage de la page peut ensuite prendre ~30 secondes (Symfony construit son cache) ; les suivants sont rapides.
 
 **Le conteneur `app` s'arrête tout seul (`Exited`)**
 → Lire l'erreur : `docker compose logs app`. Le plus souvent, c'est un souci réseau pendant `composer install` ou `npm install` : relancer `docker compose up -d`.
 
-**`Cannot find module @rollup/rollup-linux-x64-gnu`**
-→ `npm install` a été lancé sur le PC au lieu du conteneur. Supprimer le dossier `node_modules` puis `docker compose restart app`.
+**Erreur npm `EPERM` / `symlink` / `Cannot find module @rollup/...`**
+→ `node_modules` est rangé dans un volume Docker (certains disques comme l'exFAT ne supportent pas ce dont npm a besoin). Le réinitialiser :
+```bash
+docker compose down
+docker volume rm dome-uranie_node_modules
+docker compose up -d
+```
 
 **`Permission denied` sur `var/cache` ou `var/log`**
 → `docker compose exec app chmod -R a+rwX var`

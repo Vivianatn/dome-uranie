@@ -1,0 +1,9 @@
+{# Encart « Une question ? » + bouton d'impression (colonne gauche des pages légales) #}
+<div class="une-question">
+    <h2>Une question ?</h2>
+    <p>Écrivez à notre équipe, nous répondons sous 48 h ouvrées.</p>
+    <a class="bouton-contour" href="{{ path('contact') }}">Nous contacter <span aria-hidden="true">→</span></a>
+</div>
+<button class="bouton-contour" type="button" onclick="window.print()">
+    <span aria-hidden="true">⎙</span> Imprimer ou télécharger en PDF
+</button>

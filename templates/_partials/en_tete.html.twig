@@ -1,0 +1,19 @@
+{#
+    En-tête commun des pages intérieures.
+    Variables : titre, intro, page (dernier élément du fil d'Ariane),
+                fil (optionnel) = liste de { nom, url } entre « Accueil » et la page.
+#}
+<section class="en-tete-page" aria-labelledby="titre-page">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+        <ol>
+            <li><a href="{{ path('home') }}">Accueil</a></li>
+            {% for lien in fil|default([]) %}
+                <li><a href="{{ lien.url }}">{{ lien.nom }}</a></li>
+            {% endfor %}
+            <li aria-current="page">{{ page }}</li>
+        </ol>
+    </nav>
+    <h1 id="titre-page">{{ titre }}</h1>
+    <p class="en-tete-page__intro">{{ intro }}</p>
+    <div class="decor-separateur" aria-hidden="true"></div>
+</section>

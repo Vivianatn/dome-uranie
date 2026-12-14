@@ -8,6 +8,9 @@ services:
       - "8084:80"
     volumes:
       - .:/var/www/html
+      # node_modules dans un volume Docker : npm a besoin de liens symboliques,
+      # que certains disques (exFAT, FAT32) ne gèrent pas
+      - node_modules:/var/www/html/node_modules
     depends_on:
       - db
 
@@ -34,3 +37,4 @@ services:
 
 volumes:
   db_data:
+  node_modules:

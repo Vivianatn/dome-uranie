@@ -1,0 +1,131 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accessibilité · URANIE{% endblock %}
+
+{% block body %}
+    {% include '_partials/en_tete.html.twig' with {
+        titre: 'Accessibilité',
+        intro: 'Adaptez l’affichage du site à vos besoins et découvrez comment nous accueillons chacun et chacune au dôme.',
+        page: 'Accessibilité',
+    } %}
+
+    {# Section I · Réglages d’affichage #}
+    <section class="reglages">
+        <section class="carte" aria-labelledby="reglages-titre">
+            <p class="sur-titre">Réglages du site</p>
+            <h2 id="reglages-titre">Adapter l’affichage</h2>
+
+            <form class="formulaire" method="post">
+                <fieldset class="tailles-texte">
+                    <legend>Taille du texte</legend>
+                    <label><input type="radio" name="taille" value="petit"> A−<span class="visuellement-cache"> (petit)</span></label>
+                    <label><input type="radio" name="taille" value="normal" checked> A<span class="visuellement-cache"> (normal)</span></label>
+                    <label><input type="radio" name="taille" value="grand"> A+<span class="visuellement-cache"> (grand)</span></label>
+                    <label><input type="radio" name="taille" value="tres-grand"> A++<span class="visuellement-cache"> (très grand)</span></label>
+                </fieldset>
+
+                <label class="interrupteur">
+                    <input name="contraste" type="checkbox" role="switch" aria-describedby="aide-contraste">
+                    <span>Contraste élevé</span>
+                </label>
+                <p class="interrupteur__aide" id="aide-contraste">Textes et contours renforcés, fonds plus sombres.</p>
+
+                <label class="interrupteur">
+                    <input name="animations" type="checkbox" role="switch" aria-describedby="aide-animations">
+                    <span>Réduire les animations</span>
+                </label>
+                <p class="interrupteur__aide" id="aide-animations">Coupe le parallaxe, les étoiles filantes et les fondus.</p>
+
+                <label class="interrupteur">
+                    <input name="dyslexie" type="checkbox" role="switch" aria-describedby="aide-dyslexie">
+                    <span>Police adaptée à la dyslexie</span>
+                </label>
+                <p class="interrupteur__aide" id="aide-dyslexie">Lettres plus distinctes et espacement plus large.</p>
+
+                <label class="interrupteur">
+                    <input name="interlignage" type="checkbox" role="switch" aria-describedby="aide-interlignage">
+                    <span>Interlignage augmenté</span>
+                </label>
+                <p class="interrupteur__aide" id="aide-interlignage">Plus d’espace entre les lignes de texte.</p>
+
+                <label class="interrupteur">
+                    <input name="liens" type="checkbox" role="switch" aria-describedby="aide-liens">
+                    <span>Souligner tous les liens</span>
+                </label>
+                <p class="interrupteur__aide" id="aide-liens">Repérez les liens sans vous fier à la couleur.</p>
+
+                <div class="formulaire__actions">
+                    <button class="bouton-dore" type="submit">Enregistrer mes réglages</button>
+                    <button type="reset">Réinitialiser</button>
+                </div>
+                <p class="formulaire__mentions">
+                    Vos réglages sont mémorisés sur cet appareil. Ils s’ouvrent aussi depuis l’icône accessibilité de la barre de navigation.
+                </p>
+            </form>
+        </section>
+
+        <aside class="carte apercu" aria-labelledby="apercu-titre">
+            <p class="sur-titre">Aperçu des changements en direct</p>
+            <h2 id="apercu-titre">Le ciel de décembre</h2>
+            <p>Les nuits les plus longues de l’année : planètes brillantes, pluie des Géminides et Orion qui se lève.</p>
+            <a class="bouton-dore" href="#">Réserver une séance</a>
+            <p class="formulaire__mentions">Le texte de cet aperçu change selon vos réglages.</p>
+        </aside>
+    </section>
+
+    {# Section II · Nos aides au dôme #}
+    <section class="aides" aria-labelledby="aides-titre">
+        <p class="sur-titre"><span aria-hidden="true">✦</span> Sur place</p>
+        <h2 id="aides-titre">Ce que nous proposons au dôme</h2>
+        <ul class="aides__liste">
+            <li>
+                <span aria-hidden="true">◐</span>
+                <h3>Séances sensorielles douces</h3>
+                <p>Lumière tamisée, son réduit, sorties libres.</p>
+            </li>
+            <li>
+                <span aria-hidden="true">☉</span>
+                <h3>Audiodescription</h3>
+                <p>Casques de narration sur toutes les séances.</p>
+            </li>
+            <li>
+                <span aria-hidden="true">◈</span>
+                <h3>Langue des signes</h3>
+                <p>Interprète LSF sur demande, 3 semaines avant.</p>
+            </li>
+            <li>
+                <span aria-hidden="true">◎</span>
+                <h3>Boucle magnétique</h3>
+                <p>En salle et à l’accueil, pour les appareils auditifs.</p>
+            </li>
+            <li>
+                <span aria-hidden="true">⬚</span>
+                <h3>Accès fauteuil</h3>
+                <p>6 places réservées sous le dôme, ascenseur.</p>
+            </li>
+            <li>
+                <span aria-hidden="true">✎</span>
+                <h3>Documents FALC</h3>
+                <p>Programmes en Facile à lire et à comprendre.</p>
+            </li>
+        </ul>
+        <a class="bouton-contour" href="#">Accessibilité physique du bâtiment <span aria-hidden="true">→</span></a>
+    </section>
+
+    {# Section III · Déclaration d’accessibilité #}
+    <section class="carte declaration" id="declaration" aria-labelledby="declaration-titre">
+        <p class="sur-titre">Déclaration d’accessibilité</p>
+        <h2 id="declaration-titre">État de conformité du site</h2>
+        <p class="statut">Partiellement conforme au RGAA 4.1 · audit à réaliser</p>
+        <p>
+            Le Dôme Uranie s’engage à rendre son site accessible. Cette déclaration sera complétée après l’audit :
+            taux de conformité, contenus non accessibles et dérogations éventuelles.
+        </p>
+        <p>
+            Vous rencontrez un problème ? Écrivez à notre référente accessibilité :
+            <a href="mailto:accessibilite@dome-uranie.fr">accessibilite@dome-uranie.fr</a>.
+            Sans réponse satisfaisante, vous pouvez saisir le Défenseur des droits.
+        </p>
+        <a class="bouton-dore" href="{{ path('contact') }}">Signaler un problème d’accessibilité</a>
+    </section>
+{% endblock %}
