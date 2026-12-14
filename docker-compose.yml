@@ -1,0 +1,36 @@
+name: dome-uranie
+
+services:
+  # Site Symfony + Vue.js -> http://localhost:8084
+  app:
+    build: .
+    ports:
+      - "8084:80"
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      - db
+
+  # Base de données MySQL (nécessaire pour que phpMyAdmin ait quelque chose à afficher)
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: dome-uranie
+      MYSQL_USER: uranie
+      MYSQL_PASSWORD: uranie
+    volumes:
+      - db_data:/var/lib/mysql
+
+  # phpMyAdmin -> http://localhost:8085
+  phpmyadmin:
+    image: phpmyadmin
+    ports:
+      - "8085:80"
+    environment:
+      PMA_HOST: db
+    depends_on:
+      - db
+
+volumes:
+  db_data:

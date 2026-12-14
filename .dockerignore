@@ -1,0 +1,5 @@
+vendor
+node_modules
+var
+public/build
+.git

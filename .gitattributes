@@ -1,0 +1,2 @@
+# Fins de ligne Unix partout (évite les scripts cassés dans Docker sous Windows)
+* text=auto eol=lf
