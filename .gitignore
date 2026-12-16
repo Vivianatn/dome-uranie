@@ -2,6 +2,7 @@
 /node_modules/
 /var/
 /public/build/
+/public/prerender/
 .env.local
 .env.*.local
 

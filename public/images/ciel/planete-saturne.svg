@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="170" height="170" viewBox="0 0 170 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Plan&#195;&#168;te &#194;&#183; Saturne" filter="url(#filter0_d_0_15)">
+<circle cx="85" cy="85" r="45" fill="url(#paint0_linear_0_15)"/>
+<circle cx="85" cy="85" r="44.5" stroke="#E8C69B" stroke-opacity="0.6"/>
+</g>
+<defs>
+<filter id="filter0_d_0_15" x="0" y="0" width="170" height="170" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.95 0 0 0 0 0.85 0 0 0 0 0.6 0 0 0 0.4 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_15"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_15" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_15" x1="52.8571" y1="52.8571" x2="117.143" y2="117.143" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F2D999"/>
+<stop offset="1" stop-color="#99734D"/>
+</linearGradient>
+</defs>
+</svg>

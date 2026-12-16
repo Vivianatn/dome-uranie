@@ -1,2 +1,10 @@
 framework:
     secret: '%env(APP_SECRET)%'
+    # Pages d'erreur Vue (maquettes « Erreurs ») ; aperçu en dev : /_error/404, /_error/403, /_error/500, /_error/503
+    error_controller: App\Controller\ErreurController::afficher
+    # Session côté serveur pour l'espace client (cookie HttpOnly, SameSite=Lax) ; 30 jours maximum avec « rester connecté·e »
+    session:
+        cookie_secure: auto
+        cookie_samesite: lax
+        cookie_httponly: true
+        gc_maxlifetime: 2592000

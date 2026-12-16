@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none"><g>
+<g id="corner-vines">
+<path id="Vector" d="M18.0001 220C19.0001 188 27.0001 166 25.0001 132C23.0001 104 13.0001 78.9999 17.0001 52.9999C20.0001 30.9999 31.0001 19.9999 53.0001 16.9999C79.0001 12.9999 104 22.9999 132 24.9999C166 26.9999 188 18.9999 220 17.9999" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+<path id="Vector_2" d="M20 199C33 165 41 141 35 111C30 88 22 65 30 47C36 34 48 29 61 32C75 35 78 47 72 54C67 60 57 57 58 50" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+<path id="Vector_3" d="M199 20C165 33 141 41 111 35C88 30 65 22 47 30C34 36 29 48 32 61C35 75 47 78 54 72C60 67 57 57 50 58" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+</g>
+<g id="upper-foliage">
+<path id="Vector_4" d="M87 30C104 36 117 50 137 48C148 47 154 41 163 36C143 42 127 27 111 27C101 27 96 30 87 30Z" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+<path id="Vector_5" d="M107 34C126 38 138 45 153 40" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+<path id="Vector_6" d="M158 24.0001C176 21.0001 186 11.0002 205 12.0002C195 17.0002 182 24.0001 158 24.0001Z" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+</g>
+<g id="left-foliage">
+<path id="Vector_7" d="M30 87C36 104 50 117 48 137C47 148 41 154 36 163C42 143 27 127 27 111C27 101 30 96 30 87Z" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+<path id="Vector_8" d="M34 107C38 126 45 138 40 153" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+<path id="Vector_9" d="M23.9999 158C20.9999 176 10.9999 186 11.9999 205C16.9999 195 23.9999 182 23.9999 158Z" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+</g>
+<g id="crescent-moon">
+<path id="Vector_10" d="M77 70.0001C68 68.0001 61 74.0001 61 83.0001C61 92.0001 69 98.0001 78 96.0001C84 95.0001 88 91.0001 89 86.0001C84 91.0001 77 89.0001 74 84.0001C71 79.0001 72 74.0001 77 70.0001Z" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+</g>
+<g id="four-pointed-star">
+<path id="Vector_11" d="M92 59C93 67 94 69 100 70C94 71 93 73 92 81C91 73 90 71 84 70C90 69 91 67 92 59Z" stroke-width="1.2" stroke-linejoin="round" stroke="#E8C69B" />
+</g>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+<g id="Enseignants et groupes scolaires - ordi">
+<g id="Contenu Â· Enseignants">
+<g id="Section II Â· Offres par cycle">
+<g id="Contenu Â· vitesse 1">
+<g id="Ãtoile Â· MATERNELLE" filter="url(#filter0_d_442_242685)">
+<circle cx="25" cy="25" r="9" fill="#E8C69B" />
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_442_242685" x="0" y="0" width="50" height="50" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset />
+<feGaussianBlur stdDeviation="8" />
+<feColorMatrix type="matrix" values="0 0 0 0 0.91 0 0 0 0 0.776 0 0 0 0 0.608 0 0 0 0.8 0" />
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_442_242685" />
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_442_242685" result="shape" />
+</filter>
+<clipPath id="clip0_442_242685">
+<rect width="1440" height="10245" fill="white" transform="translate(-215 -2460)" />
+</clipPath>
+</defs>
+</svg>

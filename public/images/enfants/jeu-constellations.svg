@@ -1,0 +1,37 @@
+<svg width="616" height="220" viewBox="0 0 616 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Illustration du jeu">
+<rect width="616" height="220" rx="8" fill="#0F1430"/>
+<circle id="Ellipse" opacity="0.5" cx="1.5" cy="1.5" r="1.5" fill="#F8EFDE"/>
+<circle id="Ellipse_2" opacity="0.5" cx="99.5" cy="55.5" r="2.5" fill="#F8EFDE"/>
+<circle id="Ellipse_3" opacity="0.5" cx="197.5" cy="109.5" r="3.5" fill="#F8EFDE"/>
+<circle id="Ellipse_4" opacity="0.5" cx="292.5" cy="160.5" r="1.5" fill="#F8EFDE"/>
+<circle id="Ellipse_5" opacity="0.5" cx="390.5" cy="4.5" r="2.5" fill="#F8EFDE"/>
+<circle id="Ellipse_6" opacity="0.5" cx="488.5" cy="58.5" r="3.5" fill="#F8EFDE"/>
+<circle id="Ellipse_7" opacity="0.5" cx="583.5" cy="109.5" r="1.5" fill="#F8EFDE"/>
+<circle id="Ellipse_8" opacity="0.5" cx="81.5" cy="163.5" r="2.5" fill="#F8EFDE"/>
+<circle id="Ellipse_9" opacity="0.5" cx="179.5" cy="7.5" r="3.5" fill="#F8EFDE"/>
+<circle id="Ellipse_10" opacity="0.5" cx="274.5" cy="58.5" r="1.5" fill="#F8EFDE"/>
+<circle id="Ellipse_11" opacity="0.5" cx="372.5" cy="112.5" r="2.5" fill="#F8EFDE"/>
+<circle id="Ellipse_12" opacity="0.5" cx="470.5" cy="166.5" r="3.5" fill="#F8EFDE"/>
+<circle id="Ellipse_13" opacity="0.5" cx="565.5" cy="7.5" r="1.5" fill="#F8EFDE"/>
+<circle id="Ellipse_14" opacity="0.5" cx="63.5" cy="61.5" r="2.5" fill="#F8EFDE"/>
+<circle id="Ellipse_15" opacity="0.5" cx="161.5" cy="115.5" r="3.5" fill="#F8EFDE"/>
+<circle id="Ellipse_16" opacity="0.5" cx="256.5" cy="166.5" r="1.5" fill="#F8EFDE"/>
+<circle id="Ellipse_17" opacity="0.5" cx="354.5" cy="10.5" r="2.5" fill="#F8EFDE"/>
+<circle id="Ellipse_18" opacity="0.5" cx="452.5" cy="64.5" r="3.5" fill="#F8EFDE"/>
+<path id="Vector" d="M90 70L200 50" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Vector_2" d="M200 50L300 90" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Vector_3" d="M300 90L380 140" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Vector_4" d="M380 140L470 110" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Vector_5" d="M470 110L520 180" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Vector_6" d="M520 180L420 190" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Vector_7" d="M380 140L420 190" stroke-width="4" stroke-linecap="round" stroke="#E8C69B"/>
+<path id="Star" d="M90 56L93.703 64.9032L103.315 65.6738L95.9917 71.9468L98.229 81.3262L90 76.3L81.771 81.3262L84.0083 71.9468L76.6852 65.6738L86.297 64.9032L90 56Z" fill="#F8EFDE"/>
+<path id="Star_2" d="M200 36L203.703 44.9032L213.315 45.6738L205.992 51.9468L208.229 61.3262L200 56.3L191.771 61.3262L194.008 51.9468L186.685 45.6738L196.297 44.9032L200 36Z" fill="#F8EFDE"/>
+<path id="Star_3" d="M300 76L303.703 84.9032L313.315 85.6738L305.992 91.9468L308.229 101.326L300 96.3L291.771 101.326L294.008 91.9468L286.685 85.6738L296.297 84.9032L300 76Z" fill="#F8EFDE"/>
+<path id="Star_4" d="M380 126L383.703 134.903L393.315 135.674L385.992 141.947L388.229 151.326L380 146.3L371.771 151.326L374.008 141.947L366.685 135.674L376.297 134.903L380 126Z" fill="#F8EFDE"/>
+<path id="Star_5" d="M470 96L473.703 104.903L483.315 105.674L475.992 111.947L478.229 121.326L470 116.3L461.771 121.326L464.008 111.947L456.685 105.674L466.297 104.903L470 96Z" fill="#F8EFDE"/>
+<path id="Star_6" d="M520 166L523.703 174.903L533.315 175.674L525.992 181.947L528.229 191.326L520 186.3L511.771 191.326L514.008 181.947L506.685 175.674L516.297 174.903L520 166Z" fill="#F8EFDE"/>
+<path id="Star_7" d="M420 176L423.703 184.903L433.315 185.674L425.992 191.947L428.229 201.326L420 196.3L411.771 201.326L414.008 191.947L406.685 185.674L416.297 184.903L420 176Z" fill="#F8EFDE"/>
+</g>
+</svg>

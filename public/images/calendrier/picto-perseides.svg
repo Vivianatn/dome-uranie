@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="60" viewBox="0 0 55 60" fill="none">
+<g id="Calendrier et Ã©vÃ©nements - ordi">
+<g id="Contenu Â· Calendrier">
+<g id="Section V Â· PhÃ©nomÃ¨nes observables prochainement">
+<g id="Contenu Â· vitesse 1">
+<g id="PhÃ©nomÃ¨ne Â· Les PersÃ©ides">
+<path d="M-89.5 74.0998C-89.5 9.59293 -37.2069 -42.7002 27.3 -42.7002C91.8069 -42.7002 144.1 9.59295 144.1 74.0998V423.3C144.1 425.509 142.309 427.3 140.1 427.3H-85.5C-87.7091 427.3 -89.5 425.509 -89.5 423.3V74.0998Z" fill="#151B38" fill-opacity="0.9" />
+<path d="M27.2998 -42.2002C91.5304 -42.2002 143.6 9.86898 143.6 74.0996V423.3C143.6 425.233 142.033 426.8 140.1 426.8H-85.5C-87.433 426.8 -89 425.233 -89 423.3V74.0996C-88.9999 9.86904 -36.9308 -42.2001 27.2998 -42.2002Z" stroke="#E8C69B" stroke-opacity="0.5" />
+<g id="Picto art nouveau Â· Les PersÃ©ides">
+<path id="MÃ©tÃ©ore 1" d="M4.19995 2.1001C10.5 6.3001 16.8 12.6001 21 21.0001" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" stroke-opacity="0.85" />
+<path id="Ãtoile" d="M22.05 18.8999L23.0895 23.1105L27.3 24.1499L23.0895 25.1893L22.05 29.3999L21.0106 25.1893L16.8 24.1499L21.0106 23.1105L22.05 18.8999Z" fill="#E8C69B" />
+<path id="MÃ©tÃ©ore 2" d="M16.8 8.3999C23.1 12.5999 29.4 18.8999 33.6 27.2999" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" stroke-opacity="0.85" />
+<path id="Ãtoile_2" d="M34.125 25.2002L35.0605 28.9897L38.85 29.9252L35.0605 30.8607L34.125 34.6502L33.1895 30.8607L29.4 29.9252L33.1895 28.9897L34.125 25.2002Z" fill="#E8C69B" />
+<path id="MÃ©tÃ©ore 3" d="M29.4 14.7002C35.7 18.9002 42 25.2002 46.2 33.6002" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" stroke-opacity="0.85" />
+<path id="Ãtoile_3" d="M46.2 31.5L47.0316 34.8684L50.4 35.7L47.0316 36.5316L46.2 39.9L45.3684 36.5316L42 35.7L45.3684 34.8684L46.2 31.5Z" fill="#E8C69B" />
+<g id="Feuille">
+<path d="M6.30005 52.5002C12.6 44.1002 25.2001 44.1002 31.5 52.5002C25.2001 60.9002 12.6 60.9002 6.30005 52.5002ZM8.40005 52.5002H29.4001Z" fill="#E8C69B" fill-opacity="0.15" />
+<path d="M8.40005 52.5002H29.4001M6.30005 52.5002C12.6 44.1002 25.2001 44.1002 31.5001 52.5002C25.2001 60.9002 12.6 60.9002 6.30005 52.5002Z" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" stroke="#E8C69B" />
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_442_274936">
+<rect width="1440" height="8368" fill="white" transform="translate(-1199.9 -4452.7)" />
+</clipPath>
+</defs>
+</svg>

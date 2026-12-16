@@ -41,7 +41,7 @@ docker compose logs -f app
 ⏳ **Le premier démarrage prend 3 à 10 minutes** (téléchargement des images, puis `composer install` et `npm install`).
 Attendre dans les logs la ligne qui contient **`apache2 -D FOREGROUND`**, puis faire `Ctrl+C` (le site continue de tourner).
 
-✅ Ouvrir http://localhost:8084 : la page affiche « Dôme Uranie » et un message venant de Symfony.
+✅ Ouvrir http://localhost:8084 : le site Vue est pré-rendu pour rester consultable sans JavaScript et indexable.
 ✅ Ouvrir http://localhost:8085 : phpMyAdmin.
 
 ### Identifiants de la base (développement uniquement)
@@ -65,14 +65,14 @@ Attendre dans les logs la ligne qui contient **`apache2 -D FOREGROUND`**, puis f
 | Voir les logs du site            | `docker compose logs -f app` |
 | Ouvrir un terminal dans le conteneur | `docker compose exec app bash` |
 | Recompiler Vue après une modif   | `docker compose exec app npm run build` |
-| Recompiler Vue automatiquement   | `docker compose exec app npm run watch` |
+| Recompiler les pages et le pré-rendu | `docker compose exec app npm run build` |
 | Lancer une commande Symfony      | `docker compose exec app php bin/console <commande>` |
 | Ajouter un paquet PHP            | `docker compose exec app composer require <paquet>` |
 | Ajouter un paquet JS             | `docker compose exec app npm install <paquet>` |
 | Après un `git pull`              | `docker compose restart app` (réinstalle et recompile tout seul) |
 
-**Les modifications PHP / Twig sont visibles tout de suite** (simple rafraîchissement).
-**Les modifications Vue** (`assets/`) demandent `npm run build` (ou `npm run watch` laissé ouvert).
+**Les modifications PHP** sont visibles tout de suite (simple rafraîchissement).
+**Les modifications Vue** (`assets/`) demandent `npm run build`, qui compile l'application et pré-rend toutes les pages.
 
 > ⚠️ Toujours lancer `composer` et `npm` **dans le conteneur** (avec `docker compose exec app ...`), jamais directement sur ton PC.
 
@@ -91,10 +91,11 @@ La table apparaît ensuite dans phpMyAdmin.
 ## 4. Où est le code ?
 
 ```
-assets/            -> Vue.js (app.js = point d'entrée, App.vue = composant principal)
+assets/            -> Vue.js (App.vue = cadre commun, pages/ = pages, router.js = navigation)
+scripts/           -> Génération des pages HTML pré-rendues pour le SEO et les accès directs
 src/Controller/    -> Contrôleurs Symfony (pages et API)
 src/Entity/        -> Entités Doctrine (= tables de la base)
-templates/         -> Templates Twig (base.html.twig = menu + pied de page, home.html.twig = accueil)
+templates/         -> Anciens templates Twig, conservés comme référence
 public/images/     -> Images du site (à exporter depuis Figma)
 config/            -> Configuration Symfony
 migrations/        -> Migrations de base de données
@@ -102,7 +103,7 @@ migrations/        -> Migrations de base de données
 docker/            -> Config Apache + script de démarrage du conteneur
 ```
 
-Les pages sont rendues par Symfony avec Twig (`templates/`). Vue (`assets/`) sert aux parties interactives : pour l'utiliser dans une page, ajouter `<div id="app"></div>` et `<script type="module" src="/build/app.js"></script>`. Vue peut appeler l'API Symfony (exemple : `/api/hello` dans `src/Controller/HomeController.php`).
+Les pages publiques sont composées dans Vue (`assets/pages/`) et naviguées avec Vue Router. `npm run build` génère leur HTML initial dans `public/prerender/` : Symfony le sert pour conserver les URL existantes, l'affichage sans JavaScript et le référencement. Les contrôleurs Symfony restent responsables des routes et de l'API, notamment `/api/hello`.
 
 ---
 

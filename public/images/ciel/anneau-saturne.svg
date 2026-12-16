@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="189" height="45" viewBox="0 0 189 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_6" fill="white">
+<path d="M189 22.5C189 34.9264 146.691 45 94.5 45C42.3091 45 0 34.9264 0 22.5C0 10.0736 42.3091 0 94.5 0C146.691 0 189 10.0736 189 22.5Z"/>
+</mask>
+<ellipse id="Anneau" cx="94.5" cy="22.5" rx="94.5" ry="22.5" stroke-width="3" stroke="#E8C69B" stroke-opacity="0.85" mask="url(#stroke0_0_6)"/>
+</svg>

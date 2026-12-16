@@ -11,6 +11,10 @@ services:
       # node_modules dans un volume Docker : npm a besoin de liens symboliques,
       # que certains disques (exFAT, FAT32) ne gèrent pas
       - node_modules:/var/www/html/node_modules
+      # vendor et cache Symfony dans des volumes Docker : lus à chaque requête,
+      # ils sont très lents à travers le partage de fichiers Windows/macOS (~5 s par page)
+      - vendor:/var/www/html/vendor
+      - var:/var/www/html/var
     depends_on:
       - db
 
@@ -38,3 +42,5 @@ services:
 volumes:
   db_data:
   node_modules:
+  vendor:
+  var:

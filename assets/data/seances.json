@@ -1,0 +1,8 @@
+[
+ { "id": "grand-plongeon", "titre": "Le grand plongeon", "tarifs": { "Plein tarif": 12, "Tarif jeune": 7, "Enfant": 6, "Tout-petit": 0, "Pass famille": 30 } },
+ { "id": "atelier-fusee", "titre": "Atelier fusée à eau", "tarifs": { "Adulte": 14, "Enfant": 14 } },
+ { "id": "premieres-etoiles", "titre": "Premières étoiles", "tarifs": { "Billet": 6 } },
+ { "id": "geminides", "titre": "Nuit des Géminides", "tarifs": { "Billet": 10 } },
+ { "id": "pirates", "titre": "Pirates de la Voie lactée", "tarifs": { "Billet": 6 } },
+ { "id": "escape", "titre": "Escape game spatial", "tarifs": { "Billet": 25 } }
+]

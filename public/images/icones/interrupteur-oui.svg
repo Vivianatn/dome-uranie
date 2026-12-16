@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="50" height="28" viewBox="0 0 50 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Formulaires / Interrupteur">
+<rect x="0.5" y="0.5" width="49" height="27" rx="13.5" fill="#E8C69B"/>
+<rect x="0.5" y="0.5" width="49" height="27" rx="13.5" stroke="#E8C69B"/>
+<circle id="Bouton" cx="36" cy="14" r="10" fill="#0B1025"/>
+</g>
+</svg>

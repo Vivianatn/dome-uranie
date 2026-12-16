@@ -1,0 +1,8 @@
+<svg width="110" height="150" viewBox="0 0 110 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<rect x="0.75" y="0.75" width="108.5" height="148.5" rx="15.25" fill="#A86B85"/>
+<rect x="0.75" y="0.75" width="108.5" height="148.5" rx="15.25" stroke="#F8EFDE" stroke-width="1.5"/>
+<circle id="Ellipse" cx="55" cy="75" r="30" fill="#F8EFDE"/>
+<circle id="Ellipse_2" cx="75" cy="70" r="30" fill="#A86B85"/>
+</g>
+</svg>

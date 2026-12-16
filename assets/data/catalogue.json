@@ -1,0 +1,333 @@
+[
+ {
+  "id": "lampe-uranie",
+  "nom": "Lampe Uranie",
+  "rayon": "maquettes",
+  "prix": 89,
+  "age": 12,
+  "ordre": 1,
+  "retraitJour": true,
+  "texte": "Projette le ciel étoilé sur vos murs. Laiton doré, verre bleu nuit, minuterie 30 min.",
+  "variantes": {
+   "titre": "Finition",
+   "options": [
+    {
+     "libelle": "Laiton doré"
+    },
+    {
+     "libelle": "Laiton argenté"
+    }
+   ]
+  }
+ },
+ {
+  "id": "kit-dome",
+  "nom": "Construis ton dôme",
+  "rayon": "maquettes",
+  "prix": 34,
+  "age": 9,
+  "ordre": 2,
+  "retraitJour": true,
+  "texte": "84 panneaux de carton à assembler sans colle, face intérieure percée d’étoiles : glissez une lampe dedans, le ciel apparaît."
+ },
+ {
+  "id": "calendrier-2027",
+  "nom": "Calendrier du ciel 2027",
+  "rayon": "papeterie",
+  "prix": 19,
+  "age": 6,
+  "ordre": 3,
+  "retraitJour": true,
+  "texte": "Les phases de la Lune et les grands rendez-vous célestes, mois par mois, avec l’heure exacte.",
+  "variantes": {
+   "titre": "Format",
+   "options": [
+    {
+     "libelle": "Format mural"
+    },
+    {
+     "libelle": "Format bureau"
+    }
+   ]
+  }
+ },
+ {
+  "id": "carte-ciel",
+  "nom": "Carte du ciel personnalisée",
+  "rayon": "maquettes",
+  "prix": 39,
+  "age": 0,
+  "ordre": 4,
+  "texte": "Le ciel exact d’une date et d’un lieu, imprimé dans un cadre art nouveau. Impression sous 5 jours.",
+  "variantes": {
+   "titre": "Format",
+   "options": [
+    {
+     "libelle": "30 × 40 cm"
+    },
+    {
+     "libelle": "50 × 70 cm",
+     "prix": 59
+    }
+   ]
+  }
+ },
+ {
+  "id": "livre-mythes",
+  "nom": "Mythes du ciel",
+  "rayon": "papeterie",
+  "prix": 26,
+  "age": 6,
+  "ordre": 5,
+  "retraitJour": true,
+  "texte": "Les légendes des constellations, illustrées à l’encre dorée. Édition reliée, signet en ruban."
+ },
+ {
+  "id": "pins",
+  "nom": "Pin’s du ciel",
+  "rayon": "papeterie",
+  "prix": 8,
+  "age": 3,
+  "ordre": 6,
+  "retraitJour": true,
+  "texte": "Rose des vents, Lune, comète, dôme et planète : émail et métal doré.",
+  "variantes": {
+   "titre": "Choix",
+   "options": [
+    {
+     "libelle": "À l’unité"
+    },
+    {
+     "libelle": "Lot de 5",
+     "prix": 35
+    }
+   ]
+  }
+ },
+ {
+  "id": "peluche-calliope",
+  "nom": "Peluche Calliope",
+  "rayon": "peluches",
+  "prix": 29,
+  "age": 0,
+  "ordre": 7,
+  "retraitJour": true,
+  "texte": "La muse des récits, douce comme un nuage d’étoiles. Brodée, sans pièce détachable. 30 cm.",
+  "variantes": {
+   "titre": "Couleur de la tenue",
+   "options": [
+    {
+     "libelle": "Bleu nuit"
+    },
+    {
+     "libelle": "Violet"
+    },
+    {
+     "libelle": "Vieux rose"
+    }
+   ]
+  }
+ },
+ {
+  "id": "peluche-uranie",
+  "nom": "Peluche Uranie",
+  "rayon": "peluches",
+  "prix": 32,
+  "age": 3,
+  "ordre": 8,
+  "retraitJour": true,
+  "texte": "La gardienne du dôme et sa longue chevelure violette. L’amie des petits pirates. 35 cm.",
+  "variantes": {
+   "titre": "Couleur de la tenue",
+   "options": [
+    {
+     "libelle": "Bleu nuit"
+    },
+    {
+     "libelle": "Violet"
+    },
+    {
+     "libelle": "Vieux rose"
+    }
+   ]
+  }
+ },
+ {
+  "id": "puzzle-dome",
+  "nom": "Puzzle du dôme",
+  "rayon": "jeux",
+  "prix": 14,
+  "age": 6,
+  "ordre": 9,
+  "retraitJour": true,
+  "texte": "Le dôme sous la Voie lactée, boîte art nouveau.",
+  "variantes": {
+   "titre": "Taille",
+   "options": [
+    {
+     "libelle": "100 pièces"
+    },
+    {
+     "libelle": "500 pièces",
+     "prix": 22
+    }
+   ]
+  }
+ },
+ {
+  "id": "autocollants",
+  "nom": "Planches d’autocollants",
+  "rayon": "papeterie",
+  "prix": 6,
+  "age": 3,
+  "ordre": 10,
+  "retraitJour": true,
+  "texte": "Constellations, planètes et mascottes · 4 planches pailletées."
+ },
+ {
+  "id": "figurines",
+  "nom": "Figurines du cosmos",
+  "rayon": "maquettes",
+  "prix": 9,
+  "age": 6,
+  "ordre": 11,
+  "retraitJour": true,
+  "texte": "Planètes, galaxies et étoiles à collectionner, peintes à la main.",
+  "variantes": {
+   "titre": "Figurine",
+   "options": [
+    {
+     "libelle": "Saturne"
+    },
+    {
+     "libelle": "Galaxie spirale"
+    },
+    {
+     "libelle": "Étoile"
+    }
+   ]
+  }
+ },
+ {
+  "id": "affiche-voie-lactee",
+  "nom": "La Voie lactée sur le Mont-Blanc",
+  "rayon": "affiches",
+  "prix": 45,
+  "age": 12,
+  "ordre": 12,
+  "texte": "Sérigraphie numérotée et signée · Léa M., illustratrice à Annecy. Tirage n° 12 / 50."
+ },
+ {
+  "id": "affiche-zodiaque",
+  "nom": "Les douze constellations du zodiaque",
+  "rayon": "affiches",
+  "prix": 60,
+  "age": 12,
+  "ordre": 13,
+  "texte": "Gravure ornementale numérotée · Samir D., graveur à Chambéry. Tirage n° 3 / 30."
+ },
+ {
+  "id": "affiche-uranie",
+  "nom": "Uranie, muse du ciel",
+  "rayon": "affiches",
+  "prix": 50,
+  "age": 12,
+  "ordre": 14,
+  "epuise": true,
+  "texte": "Sérigraphie du Collectif Albédo. Édition épuisée."
+ },
+ {
+  "id": "affiche-saturne",
+  "nom": "Affiche Saturne",
+  "rayon": "affiches",
+  "prix": 25,
+  "age": 6,
+  "ordre": 15,
+  "retraitJour": true,
+  "texte": "Saturne et ses anneaux, aplats bleu nuit et or. 30 × 40 cm."
+ },
+ {
+  "id": "carnet-lunaire",
+  "nom": "Carnet lunaire",
+  "rayon": "papeterie",
+  "prix": 12,
+  "age": 6,
+  "ordre": 16,
+  "retraitJour": true,
+  "texte": "Un carnet d’observation : une page par nuit, la phase de la Lune déjà imprimée."
+ },
+ {
+  "id": "cartes-constellations",
+  "nom": "Jeu des constellations",
+  "rayon": "jeux",
+  "prix": 15,
+  "age": 6,
+  "ordre": 17,
+  "retraitJour": true,
+  "texte": "52 cartes pour apprendre à reconnaître les constellations en jouant en famille."
+ },
+ {
+  "id": "memory-ciel",
+  "nom": "Memory du ciel",
+  "rayon": "jeux",
+  "prix": 18,
+  "age": 3,
+  "ordre": 18,
+  "retraitJour": true,
+  "texte": "24 paires illustrées : planètes, éclipses, étoiles filantes et mascottes du dôme."
+ },
+ {
+  "id": "planisphere",
+  "nom": "Planisphère tournant",
+  "rayon": "jeux",
+  "prix": 16,
+  "age": 9,
+  "ordre": 19,
+  "retraitJour": true,
+  "texte": "Tournez le disque à la date et à l’heure : le ciel du soir apparaît, prêt à observer."
+ },
+ {
+  "id": "seance-privee",
+  "nom": "Séance privée sous le dôme",
+  "rayon": "experiences",
+  "prix": 220,
+  "age": 3,
+  "ordre": 20,
+  "texte": "Séance contée de 45 min, prénom écrit dans les étoiles, goûter sur la terrasse. Jusqu’à 20 invités."
+ },
+ {
+  "id": "carte-cadeau",
+  "nom": "Carte cadeau Uranie",
+  "rayon": "experiences",
+  "prix": 25,
+  "age": 0,
+  "ordre": 21,
+  "texte": "Valable un an sur la billetterie et la boutique.",
+  "variantes": {
+   "titre": "Montant",
+   "options": [
+    {
+     "libelle": "25 €"
+    },
+    {
+     "libelle": "50 €",
+     "prix": 50
+    },
+    {
+     "libelle": "100 €",
+     "prix": 100
+    }
+   ]
+  }
+ },
+ {
+  "id": "diplome-imprime",
+  "nom": "Diplôme imprimé du Petit Pirate",
+  "rayon": "jeux",
+  "prix": 12,
+  "age": 3,
+  "ordre": 99,
+  "horsCatalogue": true,
+  "texte": "Papier épais crème, sceau doré. Se débloque quand les 4 mini-jeux de l’espace enfants sont terminés."
+ }
+]

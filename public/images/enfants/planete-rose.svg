@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+<g id="Enfants - jeux - ordi">
+<g id="Contenu Â· Enfants">
+<g id="Section 1 Â· Uranie dans lâespace">
+<circle id="PlanÃ¨te Â· rose" cx="100" cy="100" r="100" fill="url(#paint0_linear_442_253335)" />
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_442_253335" x1="28.5714" y1="28.5714" x2="171.429" y2="171.429" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A86B85" />
+<stop offset="1" stop-color="#8C408C" />
+</linearGradient>
+<clipPath id="clip0_442_253335">
+<rect width="1920" height="5754" fill="white" transform="translate(-1640 -120)" />
+</clipPath>
+</defs>
+</svg>
